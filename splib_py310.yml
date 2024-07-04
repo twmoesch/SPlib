@@ -1,0 +1,17 @@
+name: splib_py310
+channels:
+  - defaults
+dependencies:
+  - python = 3.10
+  - jupyter
+  - matplotlib
+  - numpy
+  - pandas
+  - pip
+  - scipy
+  - pathlib
+  - pytest
+
+  - pip:
+
+
