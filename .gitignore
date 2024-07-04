@@ -1,0 +1,11 @@
+*.egg-info
+*__pycache__
+*.pyd
+*.cpp
+*.html
+*.xlsx
+*.png
+*.svg
+.db
+
+results
