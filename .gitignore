@@ -6,6 +6,7 @@
 *.xlsx
 *.png
 *.svg
-.db
-
-results
+*.db
+*.txt
+*.sldcrv
+*.dat
